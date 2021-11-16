@@ -1,1 +1,1 @@
-Welcome to the GitCrypt wiki!
+Welcome to the GitZerotrust wiki!
