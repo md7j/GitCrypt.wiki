@@ -29,8 +29,9 @@ Else merge on dev.
 ## Commit norm:
 [TYPE] CATEGORY : message
 
-
 Possible types:
 - ADD : add
 - FIX : correction
 - REM : deletion
+
+Example: [ADD] Encoder: new function to encode files in the IEncoder class
