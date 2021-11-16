@@ -32,6 +32,6 @@ Else merge on dev.
 Possible types:
 - ADD : add
 - FIX : correction
-- REM : deletion
+- RMV : deletion
 
 Example: [ADD] Encoder: new function to encode files in the IEncoder class
