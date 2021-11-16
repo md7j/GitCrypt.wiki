@@ -25,3 +25,12 @@ When the work is done, make a pull request on dev and assign at least 2 reviewer
 If changes are asked, back to step 3.
 
 Else merge on dev.
+
+## Commit norm:
+[TYPE] CATEGORY : message
+
+
+Possible types:
+- ADD : add
+- FIX : correction
+- REM : deletion
